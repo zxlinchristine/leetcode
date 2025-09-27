@@ -1,16 +1,16 @@
 /*binary search 
 
-1. «ä¦Ò¤G¤¸·j´M¬O«ç»ò·jªº?
-2. nums[mid]¬O¦p¦ó¦b°}¦C¤¤²¾°Ê?
-3.¬°¤°»ò­nmid-1? 
+1. ï¿½ï¿½Ò¤Gï¿½ï¿½ï¿½jï¿½Mï¿½Oï¿½ï¿½ï¿½jï¿½ï¿½?
+2. nums[mid]ï¿½Oï¿½pï¿½ï¿½bï¿½}ï¿½Cï¿½ï¿½ï¿½ï¿½ï¿½ï¿½?
+3.ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½nmid-1? 
 https://hackmd.io/@SupportCoding/Binary_search
-³]©w³Ì¥ªÃä(left)¬°0¡A³Ì¥kÃä(right)¬°°}¦C¼Æ´î¤@
-§ä¨ì¤¤¤ß¦ì¸m(mid)¬°·í«e³Ì¥ªÃä¸ò³Ì¥kÃäªº¥­§¡­È(¦V¤U¨ú¾ã¼Æ)
-¦pªG¤¤¤ß¼Æ¦r(nums[mid])¸ò¥Ø¼Ð¼Æ(target)¬Û¦P«h¦^¶Ç
-¦pªG¤¤¤ß¼Æ¦r¤j©ó¥Ø¼Ð¼Æ«hrightµ¥©ó¤¤¤ß¦ì¸m´î¤@
-¦pªG¤¤¤ß¼Æ¦r¤p©ó¥Ø¼Ð¼Æ«hleftµ¥©ó¤¤¤ß¦ì¸m¥[¤@
-¥¼§ä¨ì¥Bleft¤p©óµ¥©óright¡A«h¦^¨ì¨BÆJ2
-¦pªGright¤j©óleft¡A«h°±¤î¡G¥Ø¼Ð¤£¦s¦b©ó¼Æ²Õ¤¤¡Cªð¦^-1
+ï¿½]ï¿½wï¿½Ì¥ï¿½ï¿½ï¿½(left)ï¿½ï¿½0ï¿½Aï¿½Ì¥kï¿½ï¿½(right)ï¿½ï¿½ï¿½}ï¿½Cï¿½Æ´ï¿½@
+ï¿½ï¿½ì¤¤ï¿½ß¦ï¿½m(mid)ï¿½ï¿½ï¿½ï¿½ï¿½eï¿½Ì¥ï¿½ï¿½ï¿½ï¿½Ì¥kï¿½äªºï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(ï¿½Vï¿½Uï¿½ï¿½ï¿½ï¿½ï¿½)
+ï¿½pï¿½Gï¿½ï¿½ï¿½ß¼Æ¦r(nums[mid])ï¿½ï¿½Ø¼Ð¼ï¿½(target)ï¿½Û¦Pï¿½hï¿½^ï¿½ï¿½
+ï¿½pï¿½Gï¿½ï¿½ï¿½ß¼Æ¦rï¿½jï¿½ï¿½Ø¼Ð¼Æ«hrightï¿½ï¿½ï¿½ó¤¤¤ß¦ï¿½mï¿½ï¿½@
+ï¿½pï¿½Gï¿½ï¿½ï¿½ß¼Æ¦rï¿½pï¿½ï¿½Ø¼Ð¼Æ«hleftï¿½ï¿½ï¿½ó¤¤¤ß¦ï¿½mï¿½[ï¿½@
+ï¿½ï¿½ï¿½ï¿½ï¿½Bleftï¿½pï¿½óµ¥©ï¿½rightï¿½Aï¿½hï¿½^ï¿½ï¿½Bï¿½J2
+ï¿½pï¿½Grightï¿½jï¿½ï¿½leftï¿½Aï¿½hï¿½ï¿½ï¿½ï¿½Gï¿½Ø¼Ð¤ï¿½ï¿½sï¿½bï¿½ï¿½Æ²Õ¤ï¿½ï¿½Cï¿½ï¿½^-1
 */
 #include <stdio.h>
 
@@ -21,7 +21,7 @@ int search(int* nums, int numsSize, int target) {
     
     while(left<=right){
     	//mid=(right+left)/2;  //mid=4 ->(9+0)/2= 4.5 = 4 
-    	mid = left + (right - left) / 2;  // ¨¾¤î¾ã¼Æ·¸¦ì
+    	mid = left + (right - left) / 2;  // ï¿½ï¿½ï¿½ï¿½ï¿½Æ·ï¿½ï¿½ï¿½
     	printf("mid %d\n",nums[mid]);
     	if(nums[mid]==target){
     		return mid;
@@ -53,17 +53,17 @@ int main(){
 		printf("nums len:%d\n",numsSize);
 
 	}
-	// ²M°£¿é¤J½w½Ä°Ï(«Ü­«­n!!)
+	// ï¿½Mï¿½ï¿½ï¿½ï¿½Jï¿½wï¿½Ä°ï¿½(ï¿½Ü­ï¿½ï¿½n!!)
 	int c;
-	while((c=getchar())!='\n' && c!=EOF); // ²M°£¿é¤J½w½Ä°Ï
+	while((c=getchar())!='\n' && c!=EOF); // ï¿½Mï¿½ï¿½ï¿½ï¿½Jï¿½wï¿½Ä°ï¿½
 	
 	
 	printf("target =");
 	scanf("%d",&target);
 	int result = search(nums,numsSize,target);
 	
-    printf("µ²ªG: %d\n", result);
-	
+    printf("ï¿½ï¿½ï¿½G: %d\n", result);
+	printf("\n");
 	
 } 
 
